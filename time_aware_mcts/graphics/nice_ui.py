@@ -20,7 +20,7 @@ from time_aware_mcts.xai import (
     val_explanation,
 )
 from time_aware_mcts.xai.plan_next import extract_plan_path
-from time_aware_mcts.xai_rephrase import (
+from time_aware_mcts.xai_llm_rephrase import (
     clear_note,
     contrast_note,
     plan_note,

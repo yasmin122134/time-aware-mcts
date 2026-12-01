@@ -1,7 +1,6 @@
 """Ask a model to rephrase one explanation, without adding facts.
 
-This is separate from ``xai_llm``. The notes are built first. The model only
-rearranges those notes into a short, spoken paragraph.
+The notes are built first. The model only rearranges those notes into a short paragraph.
 """
 
 from __future__ import annotations
@@ -11,7 +10,7 @@ from dataclasses import dataclass
 from time_aware_mcts.xai.contrastive import ContrastiveExplanation
 from time_aware_mcts.xai.plan_next import PlanNextExplanation
 from time_aware_mcts.xai.val_explain import ValExplanation
-from time_aware_mcts.xai_rephrase.notes import note_for
+from time_aware_mcts.xai_llm_rephrase.notes import note_for
 
 MODES: tuple[str, ...] = ("plan_next", "contrastive", "val", "clear")
 
@@ -62,7 +61,7 @@ def rephrase_explanation(
         raise ValueError(f"unknown explanation mode {mode!r}")
     source = note_for(mode, plan=plan, contrast=contrast, val=val)
     if client is None:
-        from time_aware_mcts.xai_llm.client import get_default_client
+        from time_aware_mcts.xai_llm_rephrase.client import get_default_client
 
         client = get_default_client()
     if not client.ping():
