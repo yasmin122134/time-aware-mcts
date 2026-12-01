@@ -1,0 +1,58 @@
+{
+  "rows": 5,
+  "cols": 5,
+  "start": [
+    0,
+    0
+  ],
+  "goals": [
+    {
+      "loc": [
+        0,
+        4
+      ],
+      "threshold": -10.0,
+      "reward": 50.0
+    },
+    {
+      "loc": [
+        1,
+        2
+      ],
+      "threshold": -20.0,
+      "reward": 50.0
+    }
+  ],
+  "walls": [
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "special": [
+    {
+      "loc": [
+        3,
+        1
+      ],
+      "effect": 0.5,
+      "fuel": 10
+    }
+  ],
+  "fuel_per_step": 1.0,
+  "default_effect": 1.0,
+  "alpha": 0.1,
+  "beta": 0.05,
+  "default_explanation": "llm",
+  "step_reward": -1.0,
+  "gamma": 1.0,
+  "c_puct": 90,
+  "expected_decision_time": 0.03,
+  "num_simulations": 500,
+  "sim_delay_ms": 600,
+  "max_rollout_steps": 100
+}

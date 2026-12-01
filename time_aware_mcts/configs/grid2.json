@@ -1,0 +1,98 @@
+{
+  "rows": 10,
+  "cols": 10,
+  "start": [
+    0,
+    0
+  ],
+  "goals": [
+    {
+      "loc": [
+        2,
+        0
+      ],
+      "threshold": -30.0,
+      "reward": 15.0
+    },
+    {
+      "loc": [
+        5,
+        0
+      ],
+      "threshold": -30.0,
+      "reward": 15.0
+    },
+    {
+      "loc": [
+        8,
+        0
+      ],
+      "threshold": -30.0,
+      "reward": 15.0
+    },
+    {
+      "loc": [
+        0,
+        5
+      ],
+      "threshold": -6.0,
+      "reward": 120.0
+    },
+    {
+      "loc": [
+        3,
+        7
+      ],
+      "threshold": -10.0,
+      "reward": 120.0
+    },
+    {
+      "loc": [
+        8,
+        9
+      ],
+      "threshold": -16.0,
+      "reward": 120.0
+    }
+  ],
+  "walls": [
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      2
+    ]
+  ],
+  "special": [
+    {
+      "loc": [
+        0,
+        2
+      ],
+      "effect": 0.01,
+      "fuel": 18
+    }
+  ],
+  "fuel_per_step": 1.0,
+  "default_effect": 1.0,
+  "alpha": 0.1,
+  "beta": 0.05,
+  "default_explanation": "llm",
+  "step_reward": -1.0,
+  "gamma": 0.98,
+  "c_puct": 90,
+  "expected_decision_time": 0.1,
+  "num_simulations": 500,
+  "sim_delay_ms": 600,
+  "max_rollout_steps": 50
+}
